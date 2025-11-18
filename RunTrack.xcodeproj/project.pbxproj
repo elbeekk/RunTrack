@@ -6,14 +6,85 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E33FD3342EC4E5DD0089843E /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E33FD3332EC4E5DD0089843E /* WidgetKit.framework */; };
+		E33FD3362EC4E5DD0089843E /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E33FD3352EC4E5DD0089843E /* SwiftUI.framework */; };
+		E33FD3472EC4E5DD0089843E /* RunLiveActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E33FD3312EC4E5DD0089843E /* RunLiveActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E3A4B9242ECC079B0038DA18 /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = E3A4B9232ECC078F0038DA18 /* README.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E33FD3452EC4E5DD0089843E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E301D5512EC3817F00F443F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E33FD3302EC4E5DD0089843E;
+			remoteInfo = RunLiveActivityExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E33FD34C2EC4E5DD0089843E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E33FD3472EC4E5DD0089843E /* RunLiveActivityExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		E301D5592EC3817F00F443F3 /* RunTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RunTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E33FD3312EC4E5DD0089843E /* RunLiveActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RunLiveActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E33FD3332EC4E5DD0089843E /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		E33FD3352EC4E5DD0089843E /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		E3A4B9232ECC078F0038DA18 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E301D56A2EC3826F00F443F3 /* Exceptions for "RunTrack" folder in "RunTrack" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E301D5582EC3817F00F443F3 /* RunTrack */;
+		};
+		E33FD34B2EC4E5DD0089843E /* Exceptions for "RunLiveActivity" folder in "RunLiveActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E33FD3302EC4E5DD0089843E /* RunLiveActivityExtension */;
+		};
+		E33FD36C2EC4E7770089843E /* Exceptions for "RunTrack" folder in "RunLiveActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				RunAttributes.swift,
+			);
+			target = E33FD3302EC4E5DD0089843E /* RunLiveActivityExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E301D55B2EC3817F00F443F3 /* RunTrack */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E301D56A2EC3826F00F443F3 /* Exceptions for "RunTrack" folder in "RunTrack" target */,
+				E33FD36C2EC4E7770089843E /* Exceptions for "RunTrack" folder in "RunLiveActivityExtension" target */,
+			);
 			path = RunTrack;
+			sourceTree = "<group>";
+		};
+		E33FD3372EC4E5DD0089843E /* RunLiveActivity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E33FD34B2EC4E5DD0089843E /* Exceptions for "RunLiveActivity" folder in "RunLiveActivityExtension" target */,
+			);
+			path = RunLiveActivity;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +97,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E33FD32E2EC4E5DD0089843E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E33FD3362EC4E5DD0089843E /* SwiftUI.framework in Frameworks */,
+				E33FD3342EC4E5DD0089843E /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		E301D5502EC3817F00F443F3 = {
 			isa = PBXGroup;
 			children = (
+				E3A4B9232ECC078F0038DA18 /* README.md */,
 				E301D55B2EC3817F00F443F3 /* RunTrack */,
+				E33FD3372EC4E5DD0089843E /* RunLiveActivity */,
+				E33FD3322EC4E5DD0089843E /* Frameworks */,
 				E301D55A2EC3817F00F443F3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +124,18 @@
 			isa = PBXGroup;
 			children = (
 				E301D5592EC3817F00F443F3 /* RunTrack.app */,
+				E33FD3312EC4E5DD0089843E /* RunLiveActivityExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E33FD3322EC4E5DD0089843E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E33FD3332EC4E5DD0089843E /* WidgetKit.framework */,
+				E33FD3352EC4E5DD0089843E /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +148,12 @@
 				E301D5552EC3817F00F443F3 /* Sources */,
 				E301D5562EC3817F00F443F3 /* Frameworks */,
 				E301D5572EC3817F00F443F3 /* Resources */,
+				E33FD34C2EC4E5DD0089843E /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				E33FD3462EC4E5DD0089843E /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				E301D55B2EC3817F00F443F3 /* RunTrack */,
@@ -69,6 +164,28 @@
 			productName = RunTrack;
 			productReference = E301D5592EC3817F00F443F3 /* RunTrack.app */;
 			productType = "com.apple.product-type.application";
+		};
+		E33FD3302EC4E5DD0089843E /* RunLiveActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E33FD3482EC4E5DD0089843E /* Build configuration list for PBXNativeTarget "RunLiveActivityExtension" */;
+			buildPhases = (
+				E33FD32D2EC4E5DD0089843E /* Sources */,
+				E33FD32E2EC4E5DD0089843E /* Frameworks */,
+				E33FD32F2EC4E5DD0089843E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E33FD3372EC4E5DD0089843E /* RunLiveActivity */,
+			);
+			name = RunLiveActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = RunLiveActivityExtension;
+			productReference = E33FD3312EC4E5DD0089843E /* RunLiveActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +198,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					E301D5582EC3817F00F443F3 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					E33FD3302EC4E5DD0089843E = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
@@ -100,12 +220,20 @@
 			projectRoot = "";
 			targets = (
 				E301D5582EC3817F00F443F3 /* RunTrack */,
+				E33FD3302EC4E5DD0089843E /* RunLiveActivityExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		E301D5572EC3817F00F443F3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E33FD32F2EC4E5DD0089843E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +250,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E33FD32D2EC4E5DD0089843E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3A4B9242ECC079B0038DA18 /* README.md in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E33FD3462EC4E5DD0089843E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E33FD3302EC4E5DD0089843E /* RunLiveActivityExtension */;
+			targetProxy = E33FD3452EC4E5DD0089843E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		E301D5642EC3818000F443F3 /* Debug */ = {
@@ -256,11 +400,16 @@
 				DEVELOPMENT_TEAM = 988N3YY62P;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RunTrack/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "I need ur location bro";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "I need ur location bro";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -269,12 +418,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = elbek.RunTrack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -288,11 +441,16 @@
 				DEVELOPMENT_TEAM = 988N3YY62P;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RunTrack/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "I need ur location bro";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "I need ur location bro";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -301,8 +459,72 @@
 				PRODUCT_BUNDLE_IDENTIFIER = elbek.RunTrack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E33FD3492EC4E5DD0089843E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 988N3YY62P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RunLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RunLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = elbek.RunTrack.RunLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E33FD34A2EC4E5DD0089843E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 988N3YY62P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RunLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RunLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = elbek.RunTrack.RunLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -327,6 +549,15 @@
 			buildConfigurations = (
 				E301D5672EC3818000F443F3 /* Debug */,
 				E301D5682EC3818000F443F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E33FD3482EC4E5DD0089843E /* Build configuration list for PBXNativeTarget "RunLiveActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E33FD3492EC4E5DD0089843E /* Debug */,
+				E33FD34A2EC4E5DD0089843E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
